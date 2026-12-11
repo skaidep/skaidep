@@ -48,7 +48,7 @@ Our website and development work use technologies including:
 - 🌐 Website: [skaidep.com](https://skaidep.com)
 - 💻 GitHub: [@skaidep](https://github.com/skaidep)
 - 💼 LinkedIn: [skaidep](https://www.linkedin.com/in/skaidep-ai-650949455/)
-- ▶️ YouTube: [skaidep](https://youtube.com/skaidep)
+- ▶️ YouTube: [skaidep](https://youtube.com/@skaidep)
 - 📸 Instagram: [skaidep](https://instagram.com/skaidep)
 
 ---
